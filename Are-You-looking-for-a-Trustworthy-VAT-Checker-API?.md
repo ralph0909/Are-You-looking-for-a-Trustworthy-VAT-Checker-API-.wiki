@@ -1,0 +1,5 @@
+A distinct consultation number is included with each EU VAT and UK VAT number check. To prove that you legitimately verified a VAT number on a specific day, you might provide tax administrations with the consultation number.
+For failover and fault tolerance, VAT validation records are copied between data centers and saved in the cloud. We make use of AWS data centers located in the EU.
+You can Handle Government Service Downtimes
+Due to maintenance and updates, government services frequently experience interruptions. You are freed from this blocking problem thanks to [VAT number validation API](https://vatcheck.io/).
+Requests for VAT number checks are always politely accommodated, regardless of downtimes. Your request starts an automated cycle of re-validation if a response is not received right away. There's no need for manual redos. You can [click here](https://vatcheck.io/register) for further details.
